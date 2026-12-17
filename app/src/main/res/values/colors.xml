@@ -1,0 +1,5 @@
+<resources>
+    <color name="ic_bg">#8B5CF6</color>
+    <color name="window_bg_light">#FAF7FF</color>
+    <color name="window_bg_dark">#0F0B1E</color>
+</resources>

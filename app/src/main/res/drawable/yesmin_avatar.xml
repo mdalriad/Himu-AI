@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Replaceable avatar: put your own PNG named yesmin_avatar.png in res/drawable and delete this file. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp" android:height="120dp"
+    android:viewportWidth="120" android:viewportHeight="120">
+    <path android:fillColor="#C4B5FD" android:pathData="M0,60 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0" />
+    <path android:fillColor="#EC4899" android:pathData="M26,120 C26,98 42,92 60,92 C78,92 94,98 94,120 Z" />
+    <path android:fillColor="#FFD9C2" android:pathData="M34,64 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0" />
+    <path android:fillColor="#3B1D5A" android:pathData="M32,62 C32,40 46,30 60,30 C74,30 88,40 88,62 C80,50 70,46 60,46 C50,46 40,50 32,62 Z" />
+    <path android:fillColor="#3B1D5A" android:pathData="M47.5,66 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path android:fillColor="#3B1D5A" android:pathData="M67.5,66 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path android:strokeColor="#D6336C" android:strokeWidth="2.5" android:strokeLineCap="round"
+        android:pathData="M52,76 Q60,83 68,76" />
+</vector>
