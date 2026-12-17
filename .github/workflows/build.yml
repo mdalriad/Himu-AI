@@ -17,7 +17,13 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
-      - run: gradle assembleDebug --no-daemon --stacktrace
+      - name: Build
+        run: |
+          set -o pipefail
+          gradle assembleDebug --no-daemon 2>&1 | tee build.log
+      - name: Show errors only
+        if: failure()
+        run: grep -E "^e: " build.log | head -40 || true
       - uses: actions/upload-artifact@v4
         with:
           name: HimuAI-debug-apk

@@ -102,7 +102,7 @@ class ChatViewModel(private val c: AppContainer, val mode: String) : ViewModel()
         } catch (e: Exception) {
             val cancelled = e is CancellationException || !currentCoroutineContext().isActive
             withContext(NonCancellable) {
-                if (sb.isNotBlank()) try { repo.addMessage(cid, "model", sb.toString()) } catch (_: Exception) {}
+                if (sb.isNotBlank()) try { repo.addMessage(cid, "model", sb.toString()) } catch (e: Exception) {}
             }
             if (cancelled) throw CancellationException("stopped")
             _ui.update { it.copy(error = ErrorMapper.message(e)) }
@@ -136,7 +136,7 @@ class ChatViewModel(private val c: AppContainer, val mode: String) : ViewModel()
     fun cancelPending() {
         if (_ui.value.pending == null) return
         _ui.update { it.copy(pending = null) }
-        viewModelScope.launch { try { reply(pendingCid, "ঠিক আছে, বাতিল করলাম 😊") } catch (_: Exception) {} }
+        viewModelScope.launch { try { reply(pendingCid, "ঠিক আছে, বাতিল করলাম 😊") } catch (e: Exception) {} }
     }
 
     private suspend fun execute(a: Action): String = when (a) {
